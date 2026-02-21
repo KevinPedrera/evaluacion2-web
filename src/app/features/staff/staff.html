@@ -1,0 +1,20 @@
+<div class="max-w-screen-xl mx-auto p-8 mt-10">
+  <h2 class="text-3xl font-bold text-center text-gray-800 dark:text-white mb-10">🛸 Staff - Personajes de Futurama</h2>
+  
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    
+    <div *ngFor="let p of personajes" class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 transition-transform hover:-translate-y-2">
+        
+        <img class="rounded-t-lg w-full h-56 object-contain bg-gray-100 dark:bg-gray-700 p-2" [src]="p.image" alt="Imagen de {{ p.name }}" />
+        
+        <div class="p-5 text-center">
+            <h5 class="mb-2 text-xl font-bold tracking-tight text-gray-900 dark:text-white">{{ p.name }}</h5>
+            
+            <span class="bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full dark:bg-blue-900 dark:text-blue-300">
+              Género: {{ p.gender }}
+            </span>
+        </div>
+    </div>
+    
+  </div>
+</div>
